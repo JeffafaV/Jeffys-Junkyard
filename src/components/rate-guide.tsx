@@ -11,13 +11,12 @@ export type CardRate = {
 
 export const rateData: Record<CardSeries, CardRate[]> = {
   pokemon: [
-    { rarity: "Energy", price: "$0.0010" },
     { rarity: "Common / Uncommon", price: "$0.01" },
     { rarity: "Non Holo Rare", price: "$0.02" },
     { rarity: "Holo / Reverse Holo", price: "$0.03" },
     { rarity: "V / ex", price: "$0.25" },
-    { rarity: "VStar", price: "$0.40" },
-    { rarity: "VMax / GX", price: "$0.80" },
+    { rarity: "VSTAR", price: "$0.40" },
+    { rarity: "VMAX / GX", price: "$0.80" },
     { rarity: "Illustration Rare", price: "$1.00" },
   ],
 
@@ -91,7 +90,8 @@ export default function RateGuide() {
         <p className="text-xs">
           *Rates are per card. Cards should be LP to NM. MP cards will be
           considered for older cards. Card condition, language, and authenticity
-          can affect the final offer.
+          can affect the final offer. We do not buy code cards or basic energy
+          cards.
         </p>
       </div>
     </div>

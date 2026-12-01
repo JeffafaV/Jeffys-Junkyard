@@ -84,7 +84,7 @@ const faqCardInfo: FaqCardProps[] = [
   {
     question: "Are the rates guaranteed offers?",
     answer:
-      "No. The rates listed on our website are starting per-card rates, not guaranteed offers. The rates generally apply to modern cards in Lightly Played to Near Mint condition and older cards in Moderately Played to Near Mint condition. The final offer may vary depending on several factors, including card condition, authenticity, language, and current market demand. Fake cards, damaged cards, and non-English cards are not eligible for purchase. We recommend providing as much information as possible about your bulk when filling out the submission form. This helps us evaluate your collection and let you know which cards are eligible for an offer before you ship anything.",
+      "No. The rates listed on our website are starting per-card rates, not guaranteed offers. The rates generally apply to modern cards in Lightly Played to Near Mint condition and older cards in Moderately Played to Near Mint condition. The final offer may vary depending on several factors, including card condition, authenticity, language, and current market demand. Fake cards, damaged cards, code cards, basic energy cards, and non-English cards are not eligible for purchase. We recommend providing as much information as possible about your bulk when filling out the submission form. This helps us evaluate your bulk and let you know which cards are eligible for an offer before you ship anything.",
   },
   {
     question: "Can I sell individual cards or collections?",
@@ -94,7 +94,7 @@ const faqCardInfo: FaqCardProps[] = [
   {
     question: "What cards are ineligible for an offer?",
     answer:
-      "We don't accept fake cards, damaged cards, and non-English cards. Modern cards must be in Lightly Played to Near Mint condition. Older cards must be in Moderately Played to Near Mint condition. Cards that fall below these condition requirements may be ineligible for purchase or excluded from your final offer.  To get a better understanding of condition, visit TCGplayer's condition guide.",
+      "We don't accept fake cards, damaged cards, code cards, basic energy cards, and non-English cards. Modern cards must be in Lightly Played to Near Mint condition. Older cards must be in Moderately Played to Near Mint condition. Cards that fall below these condition requirements may be ineligible for purchase or excluded from your final offer.  To get a better understanding of condition, visit TCGplayer's condition guide.",
   },
   {
     question: 'What card is considered an "older" card?',
@@ -110,7 +110,7 @@ const faqCardInfo: FaqCardProps[] = [
   {
     question: "Do I need to know what type of cards I have?",
     answer:
-      "It's helpful to have a general idea of what types of cards you have, since your bulk may contain a mix of eligible and ineligible cards. You don't need to identify every individual card, but we recommend providing as much information as possible about your bulk when filling out the submission form. This allows us to know which cards may be eligible for an offer before you ship anything.",
+      "It's helpful to have a general idea of what types of cards you have, since your bulk may contain a mix of eligible and ineligible cards. You don't need to identify every individual card, but we recommend providing as much information as possible about your bulk when filling out the submission form. This allows us to know which cards may be ineligible and we will ask you to remove these cards before shipping.",
   },
   {
     question: "Do I need to know how many cards I have?",
@@ -123,7 +123,8 @@ const faqCardInfo: FaqCardProps[] = [
       "Yes. All payments are sent through PayPal using the email address you provide on the submission form. Please make sure the email address is correct and associated with your PayPal account before submitting your information. We are not responsible for payments sent to an incorrect email address, and we cannot issue a second payment if the original payment was successfully sent to the wrong account due to incorrect information provided.",
   },
   {
-    question: "Do I need to sort my cards before sending them?",
+    question:
+      "Do I need to sort my cards by TCG or rarity before sending them?",
     answer:
       "No! While sorting your cards by game or rarity can be helpful, it's not required. We accept unsorted bulk and won't reduce your offer just because your cards aren't organized. We just ask that everything is packaged securely and arrives safely. We'll take care of the sorting and identification.",
   },
@@ -132,7 +133,7 @@ const faqCardInfo: FaqCardProps[] = [
     question:
       "Do I have to use USPS Medium or Large Flat Rate Boxes to ship my bulk?",
     answer:
-      "Yes. At this time, we only cover shipping costs for USPS Medium and Large Flat Rate Boxes. Other box types and shipping methods are not eligible for prepaid shipping. When reviewing your submission photos, we'll check that you're using one of the approved USPS Flat Rate Boxes. These boxes are available for free at your local USPS post office. Please make sure you have the correct box before preparing your shipment.",
+      "Yes. At this time, we only cover shipping costs for USPS Medium and Large Flat Rate Boxes. We ask that you mainly use Large Flat Rate Boxes whenever possible. If you have additional cards that won't fit in a Large Flat Rate Box, you may use a Medium Flat Rate Box for the remaining cards. Other box types and shipping methods are not eligible for prepaid shipping. When reviewing your submission photos, we'll check that you're using approved USPS Flat Rate Boxes. These boxes are available for free at your local USPS post office. Please make sure you have the correct boxes before preparing your shipment.",
   },
   {
     question:
