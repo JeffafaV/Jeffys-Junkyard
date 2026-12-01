@@ -230,7 +230,7 @@ export default function Sell() {
           </div>
 
           <a
-            href="https://www.ebay.com/usr/jeffys_junkyard"
+            href="https://forms.gle/rdCXCpXeF4axprvw8"
             className="flex flex-row gap-2 bg-primary border border-primary rounded-2xl px-3 py-1 items-center text-primary-foreground"
           >
             Start Form <ArrowRight />
