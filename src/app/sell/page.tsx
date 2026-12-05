@@ -84,7 +84,7 @@ const faqCardInfo: FaqCardProps[] = [
   {
     question: "Are the rates guaranteed offers?",
     answer:
-      "No. The rates listed on our website are starting per-card rates, not guaranteed offers. The rates generally apply to modern cards in Lightly Played to Near Mint condition and older cards in Moderately Played to Near Mint condition. The final offer may vary depending on several factors, including card condition, authenticity, language, and current market demand. Fake cards, damaged cards, code cards, basic energy cards, and non-English cards are not eligible for purchase. We recommend providing as much information as possible about your bulk when filling out the submission form. This helps us evaluate your bulk and let you know which cards are eligible for an offer before you ship anything.",
+      "No. The rates listed on our website are starting per-card rates, not guaranteed offers. The rates generally apply to modern cards in Lightly Played to Near Mint condition and older cards in Moderately Played to Near Mint condition. The final offer may vary depending on several factors, including TCG, card condition, authenticity, language, and current market demand. Fake cards, damaged cards, code cards, basic energy cards, and non-English cards are not eligible for purchase. We recommend providing as much information as possible about your bulk when filling out the submission form. This helps us evaluate your bulk and let you know which cards are eligible for an offer before you ship anything.",
   },
   {
     question: "Can I sell individual cards or collections?",
@@ -94,12 +94,12 @@ const faqCardInfo: FaqCardProps[] = [
   {
     question: "What cards are ineligible for an offer?",
     answer:
-      "We don't accept fake cards, damaged cards, code cards, basic energy cards, and non-English cards. Modern cards must be in Lightly Played to Near Mint condition. Older cards must be in Moderately Played to Near Mint condition. Cards that fall below these condition requirements may be ineligible for purchase or excluded from your final offer.  To get a better understanding of condition, visit TCGplayer's condition guide.",
+      "We don't accept fake cards, damaged cards, code cards, basic energy cards, and non-English cards. Modern cards must be in Lightly Played to Near Mint condition. Older cards must be in Moderately Played to Near Mint condition to be considered. Cards that fall below these condition requirements may be ineligible for purchase or excluded from your final offer.  To get a better understanding of condition, visit TCGplayer's condition guide.",
   },
   {
-    question: 'What card is considered an "older" card?',
+    question: 'What is considered an "older" card?',
     answer:
-      "What qualifies as an older card depends on the trading card game. Pokémon cards printed in 2012 (BW era) or earlier are considered older cards. We are generally more flexible with condition for these cards and may accept cards in Moderately Played (MP) condition. Older Yu-Gi-Oh! and Magic: The Gathering cards are evaluated individually based on their printing, rarity, and demand. MP cards may be considered on a case-by-case basis. For other TCGs we will only accept Lightly Played to Near Mint condition regardless of age.",
+      "What qualifies as an older card depends on the trading card game and other factors. We consider Pokémon cards printed in 2013 (Black & White era) or earlier as older cards. We are generally more flexible with condition for older Pokémon cards and may accept cards in Moderately Played (MP) condition. Older Yu-Gi-Oh! and Magic: The Gathering cards may be accepted in MP condition. However, due to factors such as reprints, rarity, and market demand, offers are not guaranteed. For other TCGs we will only accept Lightly Played to Near Mint condition cards.",
   },
   {
     question:
