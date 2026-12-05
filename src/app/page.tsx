@@ -64,7 +64,7 @@ export default function Home() {
       <section className="py-15 px-5 border-b border-foreground/30">
         <div className="flex flex-col container-content mx-auto items-center gap-5">
           <h2 className="text-secondary text-center font-bold font-heading text-xl">
-            Jeffy's Junkyard services!
+            Jeffy's Junkyard Services!
           </h2>
           <div className="flex flex-col md:flex-row gap-5 md:justify-center">
             {serviceCards.map((card) => (
@@ -80,7 +80,7 @@ export default function Home() {
             Jeffy's Junkyard:
           </span>
           <h2 className="text-secondary text-center font-bold font-heading text-xl">
-            A collector with a passion for cardboard
+            A Collector With a Passion for Cardboard
           </h2>
           <p className="text-foreground text-center">
             <strong className="font-normal">
