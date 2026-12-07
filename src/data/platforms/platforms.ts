@@ -1,4 +1,11 @@
 import { MonitorPlay, Camera, Store } from "lucide-react";
+import type { LucideIcon } from "lucide-react";
+
+type PlatformProps = {
+  name: string;
+  href: string;
+  icon: LucideIcon;
+};
 
 export const platforms = {
   youtube: {
@@ -16,4 +23,4 @@ export const platforms = {
     href: "https://www.ebay.com/usr/jeffys_junkyard",
     icon: Store,
   },
-};
+} satisfies Record<string, PlatformProps>;
