@@ -1,13 +1,15 @@
 import type { Metadata } from "next";
-import { Store } from "lucide-react";
 import ShopCard from "@/components/shop-card";
 import { shopBenefits } from "@/data/shop";
+import { platforms } from "@/data/platforms/platforms";
 
 export const metadata: Metadata = {
   title: "Shop Trading Cards",
 };
 
 export default function Shop() {
+  const { ebay } = platforms;
+
   return (
     <div className="flex flex-col bg-background-alternative">
       <section className="py-15 px-5 border-b border-foreground/30">
@@ -26,10 +28,10 @@ export default function Shop() {
           </p>
 
           <a
-            href="https://www.ebay.com/usr/jeffys_junkyard"
+            href={ebay.href}
             className="flex flex-row gap-2 bg-primary border border-primary rounded-2xl px-3 py-1 items-center text-primary-foreground"
           >
-            <Store /> eBay Store
+            <ebay.icon /> {ebay.name} Store
           </a>
         </div>
       </section>
