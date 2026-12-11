@@ -3,9 +3,12 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import ServiceCard from "@/components/service-card";
 import { serviceCards } from "@/data/home";
+import { siteLinks } from "@/data/site-links/site-links";
 
 // use divide-y and divide-foreground/30 instead of border-b?
 export default function Home() {
+  const { sell, shop, content } = siteLinks;
+
   return (
     <div className="flex flex-col bg-background-alternative">
       <section className="bg-background py-15 px-5 border-b border-foreground/30">
@@ -33,19 +36,19 @@ export default function Home() {
             </p>
             <div className="flex flex-wrap gap-x-2 gap-y-5">
               <Link
-                href="/sell"
+                href={sell.href}
                 className="px-6 py-1 text-primary-foreground border border-primary bg-primary rounded-2xl text-center"
               >
-                Sell Cards
+                Sell Your Cards
               </Link>
               <Link
-                href="/shop"
+                href={shop.href}
                 className="px-3 py-1 border border-foreground rounded-2xl text-center"
               >
                 Shop Cards
               </Link>
               <Link
-                href="/content"
+                href={content.href}
                 className="px-3 py-1 border border-foreground rounded-2xl text-center"
               >
                 Watch Us
@@ -92,7 +95,7 @@ export default function Home() {
             and share our finds!
           </p>
           <Link
-            href="/content"
+            href={content.href}
             className="text-center px-3 py-1 text-primary-foreground border border-primary bg-primary rounded-2xl flex flex-row gap-1 items-center"
           >
             Watch Us
@@ -115,7 +118,7 @@ export default function Home() {
             TCGs.
           </p>
           <Link
-            href="/sell"
+            href={sell.href}
             className="text-center px-3 py-1 text-primary-foreground border border-primary bg-primary rounded-2xl flex flex-row gap-1 items-center"
           >
             Sell Your Cards
