@@ -1,11 +1,11 @@
 import { Check } from "lucide-react";
 
-export type WhyCardProps = {
+export type WhySellProps = {
   title: string;
   detail: string;
 };
 
-export default function WhySellCard({ title, detail }: WhyCardProps) {
+export default function WhySellCard({ title, detail }: WhySellProps) {
   return (
     <article className="flex flex-row gap-5 items-start border rounded-2xl bg-background p-3">
       <div className="shrink-0 p-2 bg-primary-accent/30 rounded-2xl">
@@ -13,10 +13,10 @@ export default function WhySellCard({ title, detail }: WhyCardProps) {
       </div>
 
       <div className="flex flex-col gap-2">
-        <h4 className="text-xl text-secondary font-heading font-bold">
+        <h3 className="text-xl text-secondary font-heading font-bold">
           {title}
-        </h4>
-        <h3 className="text-pretty">{detail}</h3>
+        </h3>
+        <p className="">{detail}</p>
       </div>
     </article>
   );

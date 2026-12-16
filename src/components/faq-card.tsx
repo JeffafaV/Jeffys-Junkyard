@@ -3,12 +3,12 @@
 import { useState } from "react";
 import { Plus } from "lucide-react";
 
-export type FaqCardProps = {
+export type FaqProps = {
   question: string;
   answer: string;
 };
 
-export default function FaqCard({ question, answer }: FaqCardProps) {
+export default function FaqCard({ question, answer }: FaqProps) {
   const [open, setOpen] = useState(false);
   return (
     <article className="flex flex-col gap-3 w-[100%] py-5">
