@@ -1,8 +1,8 @@
 "use client";
 
 import { useState } from "react";
-import { cardCategories } from "@/data/rates/rates";
-import type { CardStringId } from "@/data/rates/rates";
+import { cardCategories } from "@/data/component/rate-guide";
+import type { CardStringId } from "@/data/component/rate-guide";
 
 export default function RateGuide() {
   const [selectedCategory, setSelectedCategory] =

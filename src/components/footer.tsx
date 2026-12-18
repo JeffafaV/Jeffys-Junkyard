@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
-import { siteLinks } from "@/data/site-links/site-links";
-import { platforms } from "@/data/platforms/platforms";
+import { siteLinks } from "@/data/shared/site-links";
+import { platforms } from "@/data/shared/platforms";
 
 export function Footer() {
   return (

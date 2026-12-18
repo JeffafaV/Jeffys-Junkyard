@@ -2,8 +2,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import ServiceCard from "@/components/service-card";
-import { serviceCards } from "@/data/home";
-import { siteLinks } from "@/data/site-links/site-links";
+import { serviceCards } from "@/data/page/home";
+import { siteLinks } from "@/data/shared/site-links";
 
 // use divide-y and divide-foreground/30 instead of border-b?
 export default function Home() {

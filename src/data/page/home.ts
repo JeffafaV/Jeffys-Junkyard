@@ -1,5 +1,5 @@
 import type { ServiceCardProps } from "@/components/service-card";
-import { siteLinks } from "./site-links/site-links";
+import { siteLinks } from "../shared/site-links";
 
 const { sell, shop, content } = siteLinks;
 

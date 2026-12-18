@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { platforms } from "@/data/platforms/platforms";
+import { platforms } from "@/data/shared/platforms";
 
 export const metadata: Metadata = {
   title: "Watch Our Videos",

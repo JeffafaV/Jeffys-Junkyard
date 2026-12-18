@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import ShopCard from "@/components/shop-card";
-import { shopBenefits } from "@/data/shop";
-import { platforms } from "@/data/platforms/platforms";
+import { shopBenefits } from "@/data/page/shop";
+import { platforms } from "@/data/shared/platforms";
 
 export const metadata: Metadata = {
   title: "Shop Trading Cards",

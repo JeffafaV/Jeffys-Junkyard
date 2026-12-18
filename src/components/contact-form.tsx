@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { Mail } from "lucide-react";
-import { contactInfo } from "@/data/contact/contact";
+import { contactInfo } from "@/data/shared/contact";
 
 export default function ContactForm() {
   const [form, setForm] = useState({ name: "", email: "", message: "" });

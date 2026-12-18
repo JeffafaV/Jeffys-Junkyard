@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Mail } from "lucide-react";
-import { platforms } from "@/data/platforms/platforms";
-import { contactInfo } from "@/data/contact/contact";
+import { platforms } from "@/data/shared/platforms";
+import { contactInfo } from "@/data/shared/contact";
 import ContactForm from "@/components/contact-form";
 
 export const metadata: Metadata = {

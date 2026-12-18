@@ -4,7 +4,7 @@ import RateGuide from "@/components/rate-guide";
 import WhySellCard from "@/components/why-sell-card";
 import HowToSellCard from "@/components/how-to-sell-card";
 import FaqCard from "@/components/faq-card";
-import { sellingBenefits, sellingSteps, faqs } from "@/data/sell";
+import { sellingBenefits, sellingSteps, faqs } from "@/data/page/sell";
 
 export const metadata: Metadata = {
   title: "Sell Your Cards",
