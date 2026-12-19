@@ -4,7 +4,8 @@ import RateGuide from "@/components/rate-guide";
 import WhySellCard from "@/components/why-sell-card";
 import HowToSellCard from "@/components/how-to-sell-card";
 import FaqCard from "@/components/faq-card";
-import { sellingBenefits, sellingSteps, faqs } from "@/data/page/sell";
+import PageHeader from "@/components/page-intro";
+import { introData, sellingBenefits, sellingSteps, faqs } from "@/data/page/sell";
 
 export const metadata: Metadata = {
   title: "Sell Your Cards",
@@ -15,19 +16,8 @@ export default function Sell() {
     <div className="flex flex-col bg-background-alternative">
       <section className="py-15 px-5 border-b border-foreground/30">
         <div className="container-content mx-auto flex flex-col gap-5 items-start">
-          <p className="text-primary text-base">
-            <strong className="font-bold">SELL TO JEFFY'S JUNKYARD</strong>
-          </p>
-          <h1 className="text-3xl font-bold font-heading text-secondary">
-            Sell Your Trading Cards Quickly And Easily
-          </h1>
-          <p className="max-w-2xl">
-            Do you have cards collecting dust and taking up too much space? Are
-            you looking for a way to downsize your collection? Jeffy's Junkyard
-            offers a convenient way to sell your unwanted trading cards in just
-            three easy steps. When you're ready, click the link below to fill
-            out the form!
-          </p>
+          <PageHeader {...introData} />
+
           <div className="flex flex-col gap-2 font-semibold text-sm">
             <p className="flex flex-row gap-2 items-center">
               <Info

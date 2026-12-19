@@ -1,5 +1,12 @@
 import { ShieldCheck, Truck, ShoppingBag } from "lucide-react";
+import type { PageIntroProps } from "@/components/page-intro";
 import type { ShopCardProps } from "@/components/shop-card";
+
+export const introData: PageIntroProps = {
+  tagline: "TRADING CARDS FOR SALE",
+  title: "The Card Shop",
+  body: "Browse our latest trading card listings! We have everything from vintage to modern singles and everything in between. Shop directly through our eBay store and find something to add to your collection today.",
+}
 
 export const shopBenefits: ShopCardProps[] = [
   {

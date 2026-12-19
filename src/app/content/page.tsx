@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { platforms } from "@/data/shared/platforms";
+import PageIntro from "@/components/page-intro";
+import { introData } from "@/data/page/content";
 
 export const metadata: Metadata = {
   title: "Watch Our Videos",
@@ -12,18 +14,7 @@ export default function Content() {
     <div className="flex flex-col">
       <section className="py-15 px-5 border-b border-foreground/30">
         <div className="container-content flex flex-col mx-auto gap-5 items-start">
-          <p className="text-primary text-base">
-            <strong className="font-bold">VIDEOS & POSTS</strong>
-          </p>
-          <h1 className="text-3xl font-bold font-heading text-secondary">
-            Watch The Latest
-          </h1>
-          <p className="max-w-2xl">
-            Card openings, mail days, collection tours, and behind-the-scenes
-            content. My newest YouTube uploads are pulled in live, with
-            Instagram highlights below. Check out the latest videos from our
-            YouTube channel and catch up on highlights from Instagram.
-          </p>
+          <PageIntro {...introData} />
 
           <div className="flex flex-row gap-2">
             <a

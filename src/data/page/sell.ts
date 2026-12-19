@@ -1,7 +1,14 @@
 import type { WhySellProps } from "@/components/why-sell-card";
 import type { HowToSellProps } from "@/components/how-to-sell-card";
 import type { FaqProps } from "@/components/faq-card";
+import type { PageIntroProps } from "@/components/page-intro";
 import { PackageCheck, ClipboardList, CircleDollarSign } from "lucide-react";
+
+export const introData: PageIntroProps = {
+  tagline: "SELL TO JEFFY'S JUNKYARD",
+  title: "Sell Your Trading Cards Quickly And Easily",
+  body: "Do you have cards collecting dust and taking up too much space? Are you looking for a way to downsize your collection? Jeffy's Junkyard offers a convenient way to sell your unwanted trading cards in just three easy steps. When you're ready, click the link below to fill out the form!",
+}
 
 export const sellingBenefits: WhySellProps[] = [
   {

@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
 import { Mail } from "lucide-react";
+import ContactForm from "@/components/contact-form";
+import PageIntro from "@/components/page-intro";
 import { platforms } from "@/data/shared/platforms";
 import { contactInfo } from "@/data/shared/contact";
-import ContactForm from "@/components/contact-form";
+import { introData } from "@/data/page/contact";
 
 export const metadata: Metadata = {
   title: "Contact Us",
@@ -13,16 +15,7 @@ export default function Contact() {
     <div className="flex flex-col">
       <section className="py-15 px-5 border-b border-foreground/30">
         <div className="container-content flex flex-col mx-auto gap-5 items-start">
-          <p className="text-primary text-base">
-            <strong className="font-bold">CONTACT</strong>
-          </p>
-          <h1 className="text-3xl font-bold font-heading text-secondary">
-            Let's Talk Cards
-          </h1>
-          <p className="max-w-2xl">
-            Have a question about the selling process, or interested in working
-            together? Feel free to reach out through our Instagram or email!
-          </p>
+          <PageIntro {...introData} />
         </div>
       </section>
 
